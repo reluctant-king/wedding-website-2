@@ -419,6 +419,8 @@ main:focus { outline: none; }
 /* Invitation */
 .inv { padding-bottom: clamp(150px, 26vw, 280px); }
 .bless { margin: 0 0 26px; text-align: center; font: italic 400 clamp(21px, 5vw, 26px)/1.35 var(--f-disp); color: var(--sun-d); }
+.bless-img { margin: -12px auto 24px; width: clamp(96px, 24vw, 132px); }
+.bless-img img { display: block; width: 100%; height: auto; object-fit: contain; }
 .inv-grid { display: grid; gap: 30px; justify-items: center; }
 .inv-body { width: 100%; min-width: 0; }
 .inv-ph { margin: 0; width: min(320px, 84%); aspect-ratio: 4 / 5; border-radius: 200px 200px 24px 24px; overflow: hidden; background: #D6DED6; box-shadow: 0 30px 60px -34px rgba(29, 50, 39, .6), 0 0 0 1px rgba(29, 50, 39, .08); }

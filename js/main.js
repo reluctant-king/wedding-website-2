@@ -18,6 +18,7 @@
   var INVITE = {
     title: "Wedding",
     blessing: "Śrī Gurubhyo Namaḥ",
+    blessingImage: "assets/Divine Smile Ganeshaa.png",
     message:
       "With joyous hearts and the blessings of our parents, elders, and well-wishers, we invite you to share in our happiness as Lakshmi and Anandu unite in sacred matrimony at Neendoor.",
     cover: "assets/01.png",
@@ -632,6 +633,7 @@
       mist("mist--top") +
       '<div class="wrap">' +
         '<p class="bless" data-reveal>' + esc(D.blessing) + "</p>" +
+        (has(D.blessingImage) ? '<figure class="bless-img" data-reveal>' + imgTag(D.blessingImage, "") + "</figure>" : "") +
         sectionHead("With joy in our hearts", "You are invited", "invT") +
         '<div class="inv-grid has-ph">' + ph +
           '<div class="inv-body">' +
