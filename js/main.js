@@ -107,7 +107,6 @@
       "assets/02.png",
       "assets/03.jpeg",
       "assets/04.png",
-      "assets/Divine Smile Ganeshaa.png",
       "assets/IMG-20260502-WA0030.jpg.jpeg",
       "assets/IMG-20260508-WA0059.jpg.jpeg",
       "assets/IMG-20260508-WA0087.jpg.jpeg",
