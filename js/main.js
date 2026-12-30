@@ -1,14 +1,3 @@
-/* =====================================================================
-   MISTY HILLS: Standalone unminified build
-   Clean vanilla JS recovering all sections, animations, and interactions:
-   - Cloud-parting 3D canvas intro (assets/clouds.webp) + soft wind gust
-   - Multi-layer tea-garden sunrise panorama (far/far-s, mid/mid-s, near/near-s, mist)
-   - God rays, flock of birds, scroll parallax, sunrise ridge ornaments
-   - All sections in exact order + lightbox + live countdown + calendar export
-   - Procedural marching-squares topographic contour map
-   - Interactive RSVP card, bottom-left pill, and bottom-sheet modal (localStorage)
-   - Scroll-progress hairline indicator + timeline progress trail
-   ===================================================================== */
 (function () {
   "use strict";
 
@@ -39,13 +28,13 @@
     endTime: "12:25",
     tz: "Asia/Kolkata",
 
-    venue: "Sree Narayana Sharada Temple",
+    venue: "Arunodhayam Sree Narayana Sharada Temple",
     address: "MGH5+RJV, Neendoor, Keralam 686601",
     city: "Neendoor",
     mapQuery: "MGH5+RJV, Neendoor, Keralam 686601",
     mapsLink: "https://maps.app.goo.gl/aQZvPPNr77YzshNB8",
     venueNote:
-      "Join us at Sree Narayana Sharada Temple, Neendoor, as we celebrate each sacred moment. The venue is accessible via Ettumanoor and Vaikom roads.",
+      "Join us at Arunodhayam Sree Narayana Sharada Temple, Neendoor, as we celebrate each sacred moment. The venue is accessible via Ettumanoor and Vaikom roads.",
     dressCode: "Traditional Kerala attire is warmly welcomed.",
     hashtag: "#LakshmiAndAnandu",
 
@@ -77,7 +66,7 @@
     travel: [
       {
         title: "Wedding Temple",
-        text: "Sree Narayana Sharada Temple, MGH5+RJV, Neendoor, Keralam 686601",
+        text: "Arunodhayam Sree Narayana Sharada Temple, MGH5+RJV, Neendoor, Keralam 686601",
       },
       {
         title: "Bride's Residence",
@@ -217,11 +206,11 @@
   function mapsUrl(q) {
     return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q || "");
   }
-  function mapsEmbed(q) {
-    return "https://maps.google.com/maps?q=" + encodeURIComponent(q || "") + "&t=k&z=17&output=embed";
+  function mapsEmbed() {
+    return "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.1752952104125!2d76.50647537450467!3d9.679611178466747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07d4567b319691%3A0x2fd7bc323c36dd1b!2sSree%20Narayana%20Gurudeva%20Temple%2C%20Arunodayam%2C%20Neendoor!5e1!3m2!1sen!2sin!4v1798603214470!5m2!1sen!2sin";
   }
   function directionsUrl() {
-    return str(D.mapsLink) || mapsUrl(MAPQ);
+    return str(D.mapsLink) || "https://www.google.com/maps/place/Sree+Narayana+Gurudeva+Temple,+Arunodayam,+Neendoor/@9.6796112,76.5064754,17z";
   }
   function calStamp(ev, isEnd) {
     var start = new Date(toIso(ev.date, ev.time || "10:00", ev.tz));
@@ -756,7 +745,7 @@
 
   function renderVenue() {
     return '<section class="sec venue" aria-labelledby="vnT">' + mist("mist--top") +
-      '<div class="wrap">' + sectionHead("Wedding Temple Venue", "Sree Narayana Sharada Temple", "vnT") +
+      '<div class="wrap">' + sectionHead("Wedding Temple Venue", "Arunodhayam Sree Narayana Sharada Temple", "vnT") +
       '<div class="vn-grid">' +
         '<div class="vn-card mc" data-reveal>' +
           '<p class="vn-k">' + icon("pin") + "<span>Where we gather</span></p>" +
@@ -766,7 +755,7 @@
           '<div class="btns"><a class="btn btn--tea" href="' + esc(directionsUrl()) + '" target="_blank" rel="noopener">' + icon("nav") + "Get directions</a></div>" +
         "</div>" +
         '<div class="vn-map mc" data-reveal>' +
-          '<iframe data-src="' + esc(mapsEmbed(MAPQ)) + '" title="Map: ' + esc(D.venue) + '" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>' +
+          '<iframe data-src="' + esc(mapsEmbed()) + '" title="Map: ' + esc(D.venue) + '" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>' +
         "</div>" +
       "</div></div></section>";
   }
